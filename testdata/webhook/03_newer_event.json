@@ -1,0 +1,13 @@
+{
+  "eventId": "evt-002",
+  "event": "product.updated",
+  "occurredAt": "2026-12-01T11:00:00Z",
+  "data": {
+    "productId": "DEMO-001",
+    "sku": "SKU-DEMO-001",
+    "productName": "Shirt B",
+    "color": "Blue",
+    "size": "M",
+    "isActive": true
+  }
+}

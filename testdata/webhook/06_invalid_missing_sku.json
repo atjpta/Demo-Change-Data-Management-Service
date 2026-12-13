@@ -1,0 +1,13 @@
+{
+  "eventId": "evt-005",
+  "event": "product.updated",
+  "occurredAt": "2026-12-01T13:00:00Z",
+  "data": {
+    "productId": "DEMO-001",
+    "sku": "",
+    "productName": "No sku",
+    "color": "Blue",
+    "size": "M",
+    "isActive": true
+  }
+}

@@ -1,0 +1,18 @@
+root = "."
+tmp_dir = "tmp"
+
+[build]
+  cmd = "go build -o ./tmp/main ./cmd/server"
+  entrypoint = ["./tmp/main"]
+  include_ext = ["go"]
+  include_file = [".env"]
+  exclude_dir = ["tmp", "bin", "vendor"]
+  exclude_regex = ["_test.go"]
+  delay = 500
+
+  [build.windows]
+    cmd = "go build -o ./tmp/main.exe ./cmd/server"
+    entrypoint = ["tmp\\main.exe"]
+
+[misc]
+  clean_on_exit = true
